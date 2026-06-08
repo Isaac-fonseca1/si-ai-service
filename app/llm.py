@@ -100,7 +100,7 @@ def _fallback_reply(req: ChatRequest) -> str:
         )
 
     if any(w in msg for w in ["negocia", "fechar", "prioridade", "priorizar"]):
-        em_neg = [l for l in ctx.leads if l.status == "NEGOTIATION"]
+        em_neg = [l for l in ctx.leads if "negocia" in (l.status or "").lower()]
         if em_neg:
             nomes = ", ".join(l.name for l in em_neg)
             return f"Leads em negociação para priorizar: {nomes}."

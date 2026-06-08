@@ -17,8 +17,8 @@ def _context() -> CrmContext:
             byStatus=[StatusCount(status="NEGOTIATION", count=1)],
         ),
         leads=[
-            LeadContext(name="Gabriela", status="NEGOTIATION", budget=1250000),
-            LeadContext(name="Ana", status="NEW", budget=900000),
+            LeadContext(name="Gabriela", status="Negociação", budget=1250000),
+            LeadContext(name="Ana", status="Novo", budget=900000),
         ],
     )
 
